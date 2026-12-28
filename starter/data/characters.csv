@@ -1,0 +1,4 @@
+id,name,hp,attack,defense,speed,skill,skill_cooldown
+c1,巡逻队长·岚,120,18,6,14,星港重击,3
+c2,工程师·澈,95,22,4,11,电弧冲击,2
+c3,医护员·宁,80,15,8,17,修复脉冲,4

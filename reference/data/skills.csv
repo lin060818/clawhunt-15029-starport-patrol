@@ -1,0 +1,5 @@
+id,owner,name,cooldown,power,effect
+s1,c1,星港重击,3,30,damage
+s2,c2,电弧冲击,2,26,damage
+s3,c3,修复脉冲,4,40,heal_ally
+item1,all,修复药水,0,40,heal_self
